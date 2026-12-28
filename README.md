@@ -1,6 +1,6 @@
 ## Hi, I'm Nizam
 
-Full-stack engineer building tooling for AI coding agents, with a background in robotics and IoT.
+Software engineer building developer tooling and production software, plus tools that let teams work safely with AI agents. Background in lab automation, robotics and IoT.
 
 - **AI agents:** MCP servers, guardrails, spec-driven workflows
 - **Full-stack:** TypeScript, React, Angular, Node.js, Go, .NET
